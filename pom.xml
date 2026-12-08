@@ -25,6 +25,11 @@
             <artifactId>eclipselink</artifactId>
             <version>5.0.2</version>
         </dependency>
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <version>1.18.48</version>
+        </dependency>
     </dependencies>
 
 </project>
