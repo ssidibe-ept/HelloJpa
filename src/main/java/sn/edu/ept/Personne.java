@@ -19,6 +19,11 @@ public class Personne {
 
     private String nom;
 
+    @Enumerated(EnumType.STRING)
+    private Genre genre;
+
+    private Boolean isSn;
+
     @Embedded
     private Contact contact;
 

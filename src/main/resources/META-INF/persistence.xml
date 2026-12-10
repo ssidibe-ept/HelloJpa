@@ -12,6 +12,7 @@
         <class>sn.edu.ept.Contact</class>
         <class>sn.edu.ept.Enseignant</class>
         <class>sn.edu.ept.Etudiant</class>
+        <class>sn.edu.ept.Region</class>
         <properties>
             <!-- Configuration MySQL -->
             <property name="jakarta.persistence.jdbc.driver"
@@ -23,7 +24,7 @@
             <property name="jakarta.persistence.jdbc.password"
                       value="passer123"/>
             <property name="jakarta.persistence.schema-generation.database.action"
-                      value="drop-and-create"/>
+                      value="none"/>
             <property name="eclipselink.logging.level" value="FINE"/>
         </properties>
     </persistence-unit>
